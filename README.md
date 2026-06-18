@@ -94,13 +94,15 @@ docker compose up --build
 ```
 
 Then open:
-```http
+```text
 http://127.0.0.1:8000/api/projects/
 ```
 
 ## 📦 Run locally
 
 ```bash
+git clone https://github.com/VladimirDolhyi/travel-planner.git
+cd travel-planner
 python -m venv venv
 venv\Scripts\activate   # Windows
 source venv/bin/activate # macOS
@@ -113,13 +115,13 @@ python manage.py runserver
 
 ### Swagger UI:
 
-```http
+```text
 http://127.0.0.1:8000/api/doc/swagger/
 ```
 
 ### ReDoc::
 
-```http
+```text
 http://127.0.0.1:8000/api/doc/redoc/
 ```
 
