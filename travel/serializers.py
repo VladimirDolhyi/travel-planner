@@ -64,7 +64,6 @@ class TravelProjectCreateSerializer(serializers.ModelSerializer):
 
         for external_id in places_ids:
 
-            # 1. проверка через API
             artwork = ArtInstituteService.get_artwork(external_id)
 
             if not artwork:
@@ -72,7 +71,6 @@ class TravelProjectCreateSerializer(serializers.ModelSerializer):
                     f"Artwork {external_id} does not exist"
                 )
 
-            # 2. защита от дублей в БД (на всякий случай)
             if ProjectPlace.objects.filter(
                 project=project,
                 external_id=external_id
